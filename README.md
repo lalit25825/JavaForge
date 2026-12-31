@@ -1,5 +1,7 @@
 # JavaForge | From expression to verified JVM bytecode
 
+The optimizer reduced static JVM instructions from 34,810 to 26,904 (**22.71%**) across 1,000 expressions. Both compiled versions matched the interpreter in **10,000 test cases**. [Inspect the results](metrics.json) · [Reproduce the comparison](Verify.java)
+
 A standalone compiler rebuild using the JDK 24 Class-File API. Run the same input through an interpreter and two generated JVM methods to check the optimizer. The compiler accepts a small integer expression language with one input variable x, parentheses, unary minus, arithmetic and lazy conditionals. It does not compile arbitrary Java source.
 
 ## Try it
