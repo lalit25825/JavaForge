@@ -1,0 +1,7 @@
+__pycache__/
+*.class
+*.sqlite3*
+*.joblib
+data/
+.venv/
+.env
